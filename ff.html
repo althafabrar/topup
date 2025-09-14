@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top Up Free Fire</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">TopUp Game</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+    </ul>
+  </nav>
+
+  <!-- Form Section -->
+  <section class="form-section">
+    <h2>Free Fire</h2>
+    <label>ID Player:</label>
+    <input type="text" id="playerId" placeholder="Masukkan ID Player">
+
+    <label>Pilih Nominal:</label>
+    <div class="price-list">
+      <button class="price-btn" data-price="10.000" data-item="70 Diamonds">70 Diamonds - Rp 10.000</button>
+      <button class="price-btn" data-price="20.000" data-item="140 Diamonds">140 Diamonds - Rp 20.000</button>
+      <button class="price-btn" data-price="50.000" data-item="355 Diamonds">355 Diamonds - Rp 50.000</button>
+    </div>
+
+    <label>Pilih Pembayaran:</label>
+    <div class="payment-list">
+        <button class="payment-btn" data-method="Dana">Dana</button>
+        <button class="payment-btn" data-method="OVO">OVO</button>
+        <button class="payment-btn" data-method="Gopay">Gopay</button>
+        <button class="payment-btn" data-method="ShopeePay">ShopeePay</button>
+        <button class="payment-btn" data-method="Transfer Bank">Transfer Bank</button>
+    </div>  
+
+    <button class="checkout-btn">Checkout</button>
+  </section>
+</body>
+</html>

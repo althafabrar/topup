@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top Up Game</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Popup Login */
+    .login-popup {
+      display: none;
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.7);
+      justify-content: center;
+      align-items: center;
+    }
+    .login-box {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      width: 300px;
+      text-align: center;
+    }
+    .login-box h2 { margin-bottom: 15px; }
+    .login-box input {
+      width: 90%;
+      padding: 8px;
+      margin: 8px 0;
+      border: none;
+      border-radius: 5px;
+    }
+    .login-box button {
+      background: #444;
+      color: #fff;
+      border: none;
+      padding: 10px;
+      width: 100%;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .login-box button:hover { background: #666; }
+    .close-btn {
+      background: crimson;
+      margin-top: 10px;
+    }
+  </style>
+
+  
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">TopUp Game</div>
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#games">Games</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Popup Login -->
+  <div class="login-popup" id="loginPopup">
+    <div class="login-box">
+      <h2>Login Admin</h2>
+      <form onsubmit="checkLogin(event)">
+        <input type="text" id="username" placeholder="Username" required><br>
+        <input type="password" id="password" placeholder="Password" required><br>
+        <button type="submit">Login</button>
+        <button type="button" class="close-btn" onclick="closeLogin()">Tutup</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Top Up Game Favoritmu</h1>
+      <p>Cepat • Mudah • Aman</p>
+      <a href="#games" class="btn">Mulai Top Up</a>
+    </div>
+  </section>
+
+  <!-- Games -->
+  <section id="games" class="games">
+    <h2>Pilih Game</h2>
+    <div class="game-list">      
+      <div class="game-card">
+        <img src="img/mlbb.png" alt="Mobile Legends">
+        <p>Mobile Legends</p>
+        <a href="ml.html" class="btn">Top Up</a>
+      </div>
+      <div class="game-card">
+        <img src="img/ff.png" alt="Free Fire">
+        <p>Free Fire</p>
+        <a href="ff.html" class="btn">Top Up</a>
+      </div>
+      <div class="game-card">
+        <img src="img/pubg.png" alt="PUBG Mobile">
+        <p>PUBG Mobile</p>
+        <a href="pubg.html" class="btn">Top Up</a>
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- Footer -->
+  <footer id="contact">
+    <p>Top up Game Joss Jiss.</p>
+  </footer>
+  
+</body>
+</html>
